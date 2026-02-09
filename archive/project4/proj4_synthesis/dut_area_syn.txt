@@ -1,0 +1,30 @@
+ 
+****************************************
+Report : area
+Design : hart
+Version: X-2025.06
+Date   : Sat Oct 11 18:27:00 2025
+****************************************
+
+Library(s) Used:
+
+    saed32lvt_tt0p85v25c (File: /cae/apps/data/saed32_edk-2023/lib/stdcell_lvt/db_nldm/saed32lvt_tt0p85v25c.db)
+
+Number of ports:                          378
+Number of nets:                          6523
+Number of cells:                         5331
+Number of combinational cells:           4305
+Number of sequential cells:              1024
+Number of macros/black boxes:               0
+Number of buf/inv:                        896
+Number of references:                      38
+
+Combinational area:              10522.832339
+Buf/Inv area:                     1299.692441
+Noncombinational area:            7270.551682
+Macro/Black Box area:                0.000000
+Net Interconnect area:            5360.415749
+
+Total cell area:                 17793.384021
+Total area:                      23153.799770
+1

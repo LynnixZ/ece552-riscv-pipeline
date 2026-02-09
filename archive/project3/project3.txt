@@ -1,0 +1,28 @@
+[Q0]
+When writing to x0 (the zero register), the write should be ignored. The value of x0 must always remain 0x00000000.
+
+[Q1]
+The program counter (PC) is not part of the register file because it is updated by the fetch unit every cycle and participates in instruction sequencing, not general data storage. 
+
+[Q2]
+To change the number of registers, I would modify the register file depth and address width. 
+
+[Q3]
+If the wrong immediate format is selected, the instruction will compute with incorrect constant values, leading to wrong memory addresses or branch targets. R-type instructions do not use immediates; their result depends solely on register operands.
+
+[Q4]
+B-type and J-type instructions force imm[0] = 0 because instruction addresses are word-aligned, and branch/jump targets must be multiples of two bytes (or four bytes). If imm[0] were not fixed to zero, it would allow unaligned jumps.
+
+[Q5]
+The J and U formats use scattered immediate bits to align with the fixed field positions of rd, opcode, and other control bits. This design minimizes instruction decoding complexity and keeps sign-extension.
+
+[Q6]
+In the full processor, the register file supplies operands to the ALU, the immediate decoder provides sign-extended constants, and the ALU performs the arithmetic or comparison. Additional required components include the program counter logic, instruction memory
+
+[Q7]
+I would extend the ALU with a multiplier block and define a new opcode in the ISA (similar to the RV32M extension). The multiplication unit will reuse the addition module in the ALU.
+[Q8]
+Yes. For data operations, the register file can stay 32 bits wide—you would simply read the 32-bit value, modify the upper or lower 16 bits using masks and shifts, then write back the full 32-bit word. The immediate decoder would need to handle 16-bit immediates and sign- or zero-extend them to 32 bits. The ALU can remain 32-bit and apply masking so that only the selected 16 bits are affected.
+ai_statement
+I certify that my usage of LLMs is consistent with UW-Madison's academic integrity policies.
+I used ChatGPT to help me debug my code. The LLM help me align my code with iverilog code patters.

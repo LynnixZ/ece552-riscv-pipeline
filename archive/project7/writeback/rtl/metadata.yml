@@ -1,0 +1,13 @@
+---
+:id: 374598609
+:submitters:
+- :name: Hunter Chan
+  :email: hchan54@wisc.edu
+- :name: Lynnix ZOU
+  :email: qzou24@wisc.edu
+:created_at: !ruby/object:ActiveSupport::TimeWithZone
+  utc: 2025-12-03 03:45:47.382687000 Z
+  zone: !ruby/object:ActiveSupport::TimeZone
+    name: America/Los_Angeles
+  time: 2025-12-02 19:45:47.382687000 Z
+:status: processed

@@ -1,0 +1,26 @@
+# OS
+.DS_Store
+
+# PDF files
+*.pdf
+
+# Simulation outputs
+*.vcd
+*.out
+logs_asm/
+traces/
+
+# Generated / binary files
+program.mem
+*.hex
+*.o
+*.zip
+
+# Python
+__pycache__/
+.cache/
+.pytest_cache/
+
+# Build
+build/
+results.json

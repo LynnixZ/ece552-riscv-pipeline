@@ -1,0 +1,46 @@
+Author: Lynnix Zou
+
+[Q0] No. Since the result is also 32 bits, the result is trunctated to 32 bits. If the real product is larger than 
+2^32-1, the high 32 bits are discarded. thus not complete.
+
+[Q1] Min/Max, can be done by a slt and then returning a operand based on the result:
+    slt    t0, a0, a1       
+    bne    t0, zero, ret_a0 
+    addi   a0, a1, 0 
+ret_a0:
+    jalr   zero, 0(ra)
+
+[Q2] The benefit is that multiplication can be done quicker. It will be quicker to do matrix multiplication.
+The cost is that the chip will be bigger and more complexed. 
+For example, a single-cycle multiplier increases the critical path and can lower the maximum clock frequency.
+
+[Q3] Research: Recall the IA-32 (32-bit x86) assembly language you learned in ECE 354
+(Wikipedia). Describe 3 differences between RV32I and IA-32. Do not simply list
+terminology (like CISC or RISC) without describing what it means or providing an
+example.
+RV32I uses fixed 32-bit instructions. IA-32 uses variable-length 1–15 byte instructions.
+RV32I has 32 general-purpose registers; IA-32 has only 8 general-purpose registers.
+RV32I uses simple base+offset addressing and separates load/store from arithmetic.
+
+[Q4] C describes algorithms without binding operations to specific registers or exact instruction sequences. 
+It supports higher-level constructs (functions, loops, types).
+RISC-V assembly programs specify exact registers, which allows control over hardware effects.
+I would write C for most application logic; I would use RISC-V assembly for inner loops.
+
+[Q5] Compliers, assemblers, linker, and loaders. 
+Better design may result in faster excution. For example, a complier supports parallel computing may excute code faster.
+On the otherhand, bad scheduling may cause confliction in excuting the code.
+
+[Q6] The benifit will be minimal, since the main operations other than multiplication are not faster.
+There are several side effects coming from area/power side effect of the chips.
+
+[Q7] It's converting Fahrenheit to Celsius.
+This routine takes a0 as input and returns the floor of 5(a0-32)/9 if a0 bigger than 32, otherwise 0.
+It subtracts 32, multiplies by 5, then repeatedly subtracts 9 to count how many 9’s fit.
+
+[Q8] If we want to convert Celsius to Farenheit, we would want to do 32+floor(9*a/5)
+I would change t4 to 5, t1 to 9. After the loop, I would add 32 to it.
+
+[Q9] If we can add a hardware multiplication/devision, this program can do devision directly.
+
+I certify that my usage of LLMs is consistent with UW-Madison's academic integrity policies

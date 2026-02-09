@@ -1,0 +1,495 @@
+Information: Updating design information... (UID-85)
+Warning: Design 'hart' contains 1 high-fanout nets. A fanout number of 1000 will be used for delay calculations involving these nets. (TIM-134)
+ 
+****************************************
+Report : timing
+        -path full
+        -delay max
+        -nworst 5
+        -max_paths 5
+Design : hart
+Version: X-2025.06
+Date   : Sat Oct 11 18:27:00 2025
+****************************************
+
+ # A fanout number of 1000 was used for high fanout net computations.
+
+Operating Conditions: tt0p85v25c   Library: saed32lvt_tt0p85v25c
+Wire Load Model Mode: enclosed
+
+  Startpoint: rf/mem_reg[30][0]
+              (rising edge-triggered flip-flop clocked by clk)
+  Endpoint: rf/mem_reg[5][10]
+            (rising edge-triggered flip-flop clocked by clk)
+  Path Group: clk
+  Path Type: max
+
+  Des/Clust/Port     Wire Load Model       Library
+  ------------------------------------------------
+  hart               16000                 saed32lvt_tt0p85v25c
+
+  Point                                                   Incr       Path
+  --------------------------------------------------------------------------
+  clock clk (rise edge)                                   0.00       0.00
+  clock network delay (ideal)                             0.00       0.00
+  rf/mem_reg[30][0]/CLK (DFFARX1_LVT)                     0.00 #     0.00 r
+  rf/mem_reg[30][0]/QN (DFFARX1_LVT)                      0.07       0.07 r
+  U4335/Y (OA22X1_LVT)                                    0.05       0.12 r
+  U4334/Y (OA221X1_LVT)                                   0.05       0.17 r
+  U4333/Y (NAND4X0_LVT)                                   0.04       0.21 f
+  U4324/Y (AO22X1_LVT)                                    0.07       0.28 f
+  U5402/Y (AO22X1_LVT)                                    0.08       0.35 f
+  U5118/Y (INVX1_LVT)                                     0.07       0.43 r
+  U4441/Y (INVX2_LVT)                                     0.08       0.51 f
+  U4242/Y (NAND2X0_LVT)                                   0.09       0.59 r
+  execute_stage/alu_inst/sub_28/U2_1/CO (FADDX1_LVT)      0.10       0.69 r
+  execute_stage/alu_inst/sub_28/U2_2/CO (FADDX1_LVT)      0.08       0.77 r
+  execute_stage/alu_inst/sub_28/U2_3/CO (FADDX1_LVT)      0.08       0.85 r
+  execute_stage/alu_inst/sub_28/U2_4/CO (FADDX1_LVT)      0.08       0.93 r
+  execute_stage/alu_inst/sub_28/U2_5/CO (FADDX1_LVT)      0.08       1.02 r
+  execute_stage/alu_inst/sub_28/U2_6/CO (FADDX1_LVT)      0.08       1.10 r
+  execute_stage/alu_inst/sub_28/U2_7/CO (FADDX1_LVT)      0.08       1.18 r
+  execute_stage/alu_inst/sub_28/U2_8/CO (FADDX1_LVT)      0.08       1.26 r
+  execute_stage/alu_inst/sub_28/U2_9/CO (FADDX1_LVT)      0.08       1.34 r
+  execute_stage/alu_inst/sub_28/U2_10/CO (FADDX1_LVT)     0.08       1.43 r
+  execute_stage/alu_inst/sub_28/U2_11/CO (FADDX1_LVT)     0.08       1.51 r
+  execute_stage/alu_inst/sub_28/U2_12/CO (FADDX1_LVT)     0.08       1.59 r
+  execute_stage/alu_inst/sub_28/U2_13/CO (FADDX1_LVT)     0.08       1.67 r
+  execute_stage/alu_inst/sub_28/U2_14/CO (FADDX1_LVT)     0.08       1.75 r
+  execute_stage/alu_inst/sub_28/U2_15/CO (FADDX1_LVT)     0.08       1.83 r
+  execute_stage/alu_inst/sub_28/U2_16/CO (FADDX1_LVT)     0.08       1.92 r
+  execute_stage/alu_inst/sub_28/U2_17/CO (FADDX1_LVT)     0.08       2.00 r
+  execute_stage/alu_inst/sub_28/U2_18/CO (FADDX1_LVT)     0.08       2.08 r
+  execute_stage/alu_inst/sub_28/U2_19/CO (FADDX1_LVT)     0.08       2.16 r
+  execute_stage/alu_inst/sub_28/U2_20/CO (FADDX1_LVT)     0.08       2.24 r
+  execute_stage/alu_inst/sub_28/U2_21/CO (FADDX1_LVT)     0.08       2.32 r
+  execute_stage/alu_inst/sub_28/U2_22/CO (FADDX1_LVT)     0.08       2.41 r
+  execute_stage/alu_inst/sub_28/U2_23/CO (FADDX1_LVT)     0.08       2.49 r
+  execute_stage/alu_inst/sub_28/U2_24/CO (FADDX1_LVT)     0.08       2.57 r
+  execute_stage/alu_inst/sub_28/U2_25/CO (FADDX1_LVT)     0.08       2.65 r
+  execute_stage/alu_inst/sub_28/U2_26/CO (FADDX1_LVT)     0.08       2.73 r
+  execute_stage/alu_inst/sub_28/U2_27/CO (FADDX1_LVT)     0.08       2.81 r
+  execute_stage/alu_inst/sub_28/U2_28/CO (FADDX1_LVT)     0.08       2.90 r
+  execute_stage/alu_inst/sub_28/U2_29/CO (FADDX1_LVT)     0.08       2.98 r
+  execute_stage/alu_inst/sub_28/U2_30/CO (FADDX1_LVT)     0.08       3.06 r
+  execute_stage/alu_inst/sub_28/U2_31/S (FADDX1_LVT)      0.10       3.16 f
+  U2895/Y (AO222X1_LVT)                                   0.07       3.23 f
+  U5119/Y (OR2X1_LVT)                                     0.05       3.28 f
+  U4886/Y (OR4X1_LVT)                                     0.08       3.36 f
+  U82/Y (NOR4X1_LVT)                                      0.08       3.44 r
+  U2623/Y (NAND4X0_LVT)                                   0.05       3.48 f
+  U5120/Y (XOR2X1_LVT)                                    0.08       3.57 f
+  U2622/Y (AND2X1_LVT)                                    0.04       3.61 f
+  U2621/Y (OA222X1_LVT)                                   0.05       3.66 f
+  U2620/Y (NAND3X0_LVT)                                   0.04       3.70 r
+  U2619/Y (NAND2X0_LVT)                                   0.04       3.74 f
+  U2618/Y (AND2X1_LVT)                                    0.08       3.82 f
+  U4435/Y (INVX1_LVT)                                     0.06       3.88 r
+  U4882/Y (INVX1_LVT)                                     0.05       3.92 f
+  U2617/Y (OA21X1_LVT)                                    0.07       3.99 f
+  U2615/Y (OR2X1_LVT)                                     0.05       4.04 f
+  U5282/Y (AOI221X1_LVT)                                  0.05       4.09 r
+  U2614/Y (NAND4X0_LVT)                                   0.04       4.14 f
+  U5117/Y (INVX1_LVT)                                     0.05       4.18 r
+  U2256/Y (AND3X1_LVT)                                    0.07       4.25 r
+  U1441/Y (NAND2X0_LVT)                                   0.11       4.36 f
+  U4756/Y (INVX1_LVT)                                     0.12       4.47 r
+  U4533/Y (INVX1_LVT)                                     0.06       4.53 f
+  U4532/Y (INVX1_LVT)                                     0.09       4.62 r
+  U1429/Y (AO22X1_LVT)                                    0.07       4.69 r
+  rf/mem_reg[5][10]/D (DFFARX1_LVT)                       0.01       4.70 r
+  data arrival time                                                  4.70
+
+  clock clk (rise edge)                                   7.00       7.00
+  clock network delay (ideal)                             0.00       7.00
+  rf/mem_reg[5][10]/CLK (DFFARX1_LVT)                     0.00       7.00 r
+  library setup time                                     -0.03       6.97
+  data required time                                                 6.97
+  --------------------------------------------------------------------------
+  data required time                                                 6.97
+  data arrival time                                                 -4.70
+  --------------------------------------------------------------------------
+  slack (MET)                                                        2.27
+
+
+  Startpoint: rf/mem_reg[30][0]
+              (rising edge-triggered flip-flop clocked by clk)
+  Endpoint: rf/mem_reg[5][11]
+            (rising edge-triggered flip-flop clocked by clk)
+  Path Group: clk
+  Path Type: max
+
+  Des/Clust/Port     Wire Load Model       Library
+  ------------------------------------------------
+  hart               16000                 saed32lvt_tt0p85v25c
+
+  Point                                                   Incr       Path
+  --------------------------------------------------------------------------
+  clock clk (rise edge)                                   0.00       0.00
+  clock network delay (ideal)                             0.00       0.00
+  rf/mem_reg[30][0]/CLK (DFFARX1_LVT)                     0.00 #     0.00 r
+  rf/mem_reg[30][0]/QN (DFFARX1_LVT)                      0.07       0.07 r
+  U4335/Y (OA22X1_LVT)                                    0.05       0.12 r
+  U4334/Y (OA221X1_LVT)                                   0.05       0.17 r
+  U4333/Y (NAND4X0_LVT)                                   0.04       0.21 f
+  U4324/Y (AO22X1_LVT)                                    0.07       0.28 f
+  U5402/Y (AO22X1_LVT)                                    0.08       0.35 f
+  U5118/Y (INVX1_LVT)                                     0.07       0.43 r
+  U4441/Y (INVX2_LVT)                                     0.08       0.51 f
+  U4242/Y (NAND2X0_LVT)                                   0.09       0.59 r
+  execute_stage/alu_inst/sub_28/U2_1/CO (FADDX1_LVT)      0.10       0.69 r
+  execute_stage/alu_inst/sub_28/U2_2/CO (FADDX1_LVT)      0.08       0.77 r
+  execute_stage/alu_inst/sub_28/U2_3/CO (FADDX1_LVT)      0.08       0.85 r
+  execute_stage/alu_inst/sub_28/U2_4/CO (FADDX1_LVT)      0.08       0.93 r
+  execute_stage/alu_inst/sub_28/U2_5/CO (FADDX1_LVT)      0.08       1.02 r
+  execute_stage/alu_inst/sub_28/U2_6/CO (FADDX1_LVT)      0.08       1.10 r
+  execute_stage/alu_inst/sub_28/U2_7/CO (FADDX1_LVT)      0.08       1.18 r
+  execute_stage/alu_inst/sub_28/U2_8/CO (FADDX1_LVT)      0.08       1.26 r
+  execute_stage/alu_inst/sub_28/U2_9/CO (FADDX1_LVT)      0.08       1.34 r
+  execute_stage/alu_inst/sub_28/U2_10/CO (FADDX1_LVT)     0.08       1.43 r
+  execute_stage/alu_inst/sub_28/U2_11/CO (FADDX1_LVT)     0.08       1.51 r
+  execute_stage/alu_inst/sub_28/U2_12/CO (FADDX1_LVT)     0.08       1.59 r
+  execute_stage/alu_inst/sub_28/U2_13/CO (FADDX1_LVT)     0.08       1.67 r
+  execute_stage/alu_inst/sub_28/U2_14/CO (FADDX1_LVT)     0.08       1.75 r
+  execute_stage/alu_inst/sub_28/U2_15/CO (FADDX1_LVT)     0.08       1.83 r
+  execute_stage/alu_inst/sub_28/U2_16/CO (FADDX1_LVT)     0.08       1.92 r
+  execute_stage/alu_inst/sub_28/U2_17/CO (FADDX1_LVT)     0.08       2.00 r
+  execute_stage/alu_inst/sub_28/U2_18/CO (FADDX1_LVT)     0.08       2.08 r
+  execute_stage/alu_inst/sub_28/U2_19/CO (FADDX1_LVT)     0.08       2.16 r
+  execute_stage/alu_inst/sub_28/U2_20/CO (FADDX1_LVT)     0.08       2.24 r
+  execute_stage/alu_inst/sub_28/U2_21/CO (FADDX1_LVT)     0.08       2.32 r
+  execute_stage/alu_inst/sub_28/U2_22/CO (FADDX1_LVT)     0.08       2.41 r
+  execute_stage/alu_inst/sub_28/U2_23/CO (FADDX1_LVT)     0.08       2.49 r
+  execute_stage/alu_inst/sub_28/U2_24/CO (FADDX1_LVT)     0.08       2.57 r
+  execute_stage/alu_inst/sub_28/U2_25/CO (FADDX1_LVT)     0.08       2.65 r
+  execute_stage/alu_inst/sub_28/U2_26/CO (FADDX1_LVT)     0.08       2.73 r
+  execute_stage/alu_inst/sub_28/U2_27/CO (FADDX1_LVT)     0.08       2.81 r
+  execute_stage/alu_inst/sub_28/U2_28/CO (FADDX1_LVT)     0.08       2.90 r
+  execute_stage/alu_inst/sub_28/U2_29/CO (FADDX1_LVT)     0.08       2.98 r
+  execute_stage/alu_inst/sub_28/U2_30/CO (FADDX1_LVT)     0.08       3.06 r
+  execute_stage/alu_inst/sub_28/U2_31/S (FADDX1_LVT)      0.10       3.16 f
+  U2895/Y (AO222X1_LVT)                                   0.07       3.23 f
+  U5119/Y (OR2X1_LVT)                                     0.05       3.28 f
+  U4886/Y (OR4X1_LVT)                                     0.08       3.36 f
+  U82/Y (NOR4X1_LVT)                                      0.08       3.44 r
+  U2623/Y (NAND4X0_LVT)                                   0.05       3.48 f
+  U5120/Y (XOR2X1_LVT)                                    0.08       3.57 f
+  U2622/Y (AND2X1_LVT)                                    0.04       3.61 f
+  U2621/Y (OA222X1_LVT)                                   0.05       3.66 f
+  U2620/Y (NAND3X0_LVT)                                   0.04       3.70 r
+  U2619/Y (NAND2X0_LVT)                                   0.04       3.74 f
+  U2618/Y (AND2X1_LVT)                                    0.08       3.82 f
+  U4435/Y (INVX1_LVT)                                     0.06       3.88 r
+  U4882/Y (INVX1_LVT)                                     0.05       3.92 f
+  U2617/Y (OA21X1_LVT)                                    0.07       3.99 f
+  U2615/Y (OR2X1_LVT)                                     0.05       4.04 f
+  U5282/Y (AOI221X1_LVT)                                  0.05       4.09 r
+  U2614/Y (NAND4X0_LVT)                                   0.04       4.14 f
+  U5117/Y (INVX1_LVT)                                     0.05       4.18 r
+  U2256/Y (AND3X1_LVT)                                    0.07       4.25 r
+  U1441/Y (NAND2X0_LVT)                                   0.11       4.36 f
+  U4756/Y (INVX1_LVT)                                     0.12       4.47 r
+  U4533/Y (INVX1_LVT)                                     0.06       4.53 f
+  U4532/Y (INVX1_LVT)                                     0.09       4.62 r
+  U1428/Y (AO22X1_LVT)                                    0.07       4.69 r
+  rf/mem_reg[5][11]/D (DFFARX1_LVT)                       0.01       4.70 r
+  data arrival time                                                  4.70
+
+  clock clk (rise edge)                                   7.00       7.00
+  clock network delay (ideal)                             0.00       7.00
+  rf/mem_reg[5][11]/CLK (DFFARX1_LVT)                     0.00       7.00 r
+  library setup time                                     -0.03       6.97
+  data required time                                                 6.97
+  --------------------------------------------------------------------------
+  data required time                                                 6.97
+  data arrival time                                                 -4.70
+  --------------------------------------------------------------------------
+  slack (MET)                                                        2.27
+
+
+  Startpoint: rf/mem_reg[30][0]
+              (rising edge-triggered flip-flop clocked by clk)
+  Endpoint: rf/mem_reg[5][19]
+            (rising edge-triggered flip-flop clocked by clk)
+  Path Group: clk
+  Path Type: max
+
+  Des/Clust/Port     Wire Load Model       Library
+  ------------------------------------------------
+  hart               16000                 saed32lvt_tt0p85v25c
+
+  Point                                                   Incr       Path
+  --------------------------------------------------------------------------
+  clock clk (rise edge)                                   0.00       0.00
+  clock network delay (ideal)                             0.00       0.00
+  rf/mem_reg[30][0]/CLK (DFFARX1_LVT)                     0.00 #     0.00 r
+  rf/mem_reg[30][0]/QN (DFFARX1_LVT)                      0.07       0.07 r
+  U4335/Y (OA22X1_LVT)                                    0.05       0.12 r
+  U4334/Y (OA221X1_LVT)                                   0.05       0.17 r
+  U4333/Y (NAND4X0_LVT)                                   0.04       0.21 f
+  U4324/Y (AO22X1_LVT)                                    0.07       0.28 f
+  U5402/Y (AO22X1_LVT)                                    0.08       0.35 f
+  U5118/Y (INVX1_LVT)                                     0.07       0.43 r
+  U4441/Y (INVX2_LVT)                                     0.08       0.51 f
+  U4242/Y (NAND2X0_LVT)                                   0.09       0.59 r
+  execute_stage/alu_inst/sub_28/U2_1/CO (FADDX1_LVT)      0.10       0.69 r
+  execute_stage/alu_inst/sub_28/U2_2/CO (FADDX1_LVT)      0.08       0.77 r
+  execute_stage/alu_inst/sub_28/U2_3/CO (FADDX1_LVT)      0.08       0.85 r
+  execute_stage/alu_inst/sub_28/U2_4/CO (FADDX1_LVT)      0.08       0.93 r
+  execute_stage/alu_inst/sub_28/U2_5/CO (FADDX1_LVT)      0.08       1.02 r
+  execute_stage/alu_inst/sub_28/U2_6/CO (FADDX1_LVT)      0.08       1.10 r
+  execute_stage/alu_inst/sub_28/U2_7/CO (FADDX1_LVT)      0.08       1.18 r
+  execute_stage/alu_inst/sub_28/U2_8/CO (FADDX1_LVT)      0.08       1.26 r
+  execute_stage/alu_inst/sub_28/U2_9/CO (FADDX1_LVT)      0.08       1.34 r
+  execute_stage/alu_inst/sub_28/U2_10/CO (FADDX1_LVT)     0.08       1.43 r
+  execute_stage/alu_inst/sub_28/U2_11/CO (FADDX1_LVT)     0.08       1.51 r
+  execute_stage/alu_inst/sub_28/U2_12/CO (FADDX1_LVT)     0.08       1.59 r
+  execute_stage/alu_inst/sub_28/U2_13/CO (FADDX1_LVT)     0.08       1.67 r
+  execute_stage/alu_inst/sub_28/U2_14/CO (FADDX1_LVT)     0.08       1.75 r
+  execute_stage/alu_inst/sub_28/U2_15/CO (FADDX1_LVT)     0.08       1.83 r
+  execute_stage/alu_inst/sub_28/U2_16/CO (FADDX1_LVT)     0.08       1.92 r
+  execute_stage/alu_inst/sub_28/U2_17/CO (FADDX1_LVT)     0.08       2.00 r
+  execute_stage/alu_inst/sub_28/U2_18/CO (FADDX1_LVT)     0.08       2.08 r
+  execute_stage/alu_inst/sub_28/U2_19/CO (FADDX1_LVT)     0.08       2.16 r
+  execute_stage/alu_inst/sub_28/U2_20/CO (FADDX1_LVT)     0.08       2.24 r
+  execute_stage/alu_inst/sub_28/U2_21/CO (FADDX1_LVT)     0.08       2.32 r
+  execute_stage/alu_inst/sub_28/U2_22/CO (FADDX1_LVT)     0.08       2.41 r
+  execute_stage/alu_inst/sub_28/U2_23/CO (FADDX1_LVT)     0.08       2.49 r
+  execute_stage/alu_inst/sub_28/U2_24/CO (FADDX1_LVT)     0.08       2.57 r
+  execute_stage/alu_inst/sub_28/U2_25/CO (FADDX1_LVT)     0.08       2.65 r
+  execute_stage/alu_inst/sub_28/U2_26/CO (FADDX1_LVT)     0.08       2.73 r
+  execute_stage/alu_inst/sub_28/U2_27/CO (FADDX1_LVT)     0.08       2.81 r
+  execute_stage/alu_inst/sub_28/U2_28/CO (FADDX1_LVT)     0.08       2.90 r
+  execute_stage/alu_inst/sub_28/U2_29/CO (FADDX1_LVT)     0.08       2.98 r
+  execute_stage/alu_inst/sub_28/U2_30/CO (FADDX1_LVT)     0.08       3.06 r
+  execute_stage/alu_inst/sub_28/U2_31/S (FADDX1_LVT)      0.10       3.16 f
+  U2895/Y (AO222X1_LVT)                                   0.07       3.23 f
+  U5119/Y (OR2X1_LVT)                                     0.05       3.28 f
+  U4886/Y (OR4X1_LVT)                                     0.08       3.36 f
+  U82/Y (NOR4X1_LVT)                                      0.08       3.44 r
+  U2623/Y (NAND4X0_LVT)                                   0.05       3.48 f
+  U5120/Y (XOR2X1_LVT)                                    0.08       3.57 f
+  U2622/Y (AND2X1_LVT)                                    0.04       3.61 f
+  U2621/Y (OA222X1_LVT)                                   0.05       3.66 f
+  U2620/Y (NAND3X0_LVT)                                   0.04       3.70 r
+  U2619/Y (NAND2X0_LVT)                                   0.04       3.74 f
+  U2618/Y (AND2X1_LVT)                                    0.08       3.82 f
+  U4435/Y (INVX1_LVT)                                     0.06       3.88 r
+  U4882/Y (INVX1_LVT)                                     0.05       3.92 f
+  U2617/Y (OA21X1_LVT)                                    0.07       3.99 f
+  U2615/Y (OR2X1_LVT)                                     0.05       4.04 f
+  U5282/Y (AOI221X1_LVT)                                  0.05       4.09 r
+  U2614/Y (NAND4X0_LVT)                                   0.04       4.14 f
+  U5117/Y (INVX1_LVT)                                     0.05       4.18 r
+  U2256/Y (AND3X1_LVT)                                    0.07       4.25 r
+  U1441/Y (NAND2X0_LVT)                                   0.11       4.36 f
+  U4756/Y (INVX1_LVT)                                     0.12       4.47 r
+  U4533/Y (INVX1_LVT)                                     0.06       4.53 f
+  U4532/Y (INVX1_LVT)                                     0.09       4.62 r
+  U1419/Y (AO22X1_LVT)                                    0.07       4.69 r
+  rf/mem_reg[5][19]/D (DFFARX1_LVT)                       0.01       4.70 r
+  data arrival time                                                  4.70
+
+  clock clk (rise edge)                                   7.00       7.00
+  clock network delay (ideal)                             0.00       7.00
+  rf/mem_reg[5][19]/CLK (DFFARX1_LVT)                     0.00       7.00 r
+  library setup time                                     -0.03       6.97
+  data required time                                                 6.97
+  --------------------------------------------------------------------------
+  data required time                                                 6.97
+  data arrival time                                                 -4.70
+  --------------------------------------------------------------------------
+  slack (MET)                                                        2.27
+
+
+  Startpoint: rf/mem_reg[30][0]
+              (rising edge-triggered flip-flop clocked by clk)
+  Endpoint: rf/mem_reg[5][21]
+            (rising edge-triggered flip-flop clocked by clk)
+  Path Group: clk
+  Path Type: max
+
+  Des/Clust/Port     Wire Load Model       Library
+  ------------------------------------------------
+  hart               16000                 saed32lvt_tt0p85v25c
+
+  Point                                                   Incr       Path
+  --------------------------------------------------------------------------
+  clock clk (rise edge)                                   0.00       0.00
+  clock network delay (ideal)                             0.00       0.00
+  rf/mem_reg[30][0]/CLK (DFFARX1_LVT)                     0.00 #     0.00 r
+  rf/mem_reg[30][0]/QN (DFFARX1_LVT)                      0.07       0.07 r
+  U4335/Y (OA22X1_LVT)                                    0.05       0.12 r
+  U4334/Y (OA221X1_LVT)                                   0.05       0.17 r
+  U4333/Y (NAND4X0_LVT)                                   0.04       0.21 f
+  U4324/Y (AO22X1_LVT)                                    0.07       0.28 f
+  U5402/Y (AO22X1_LVT)                                    0.08       0.35 f
+  U5118/Y (INVX1_LVT)                                     0.07       0.43 r
+  U4441/Y (INVX2_LVT)                                     0.08       0.51 f
+  U4242/Y (NAND2X0_LVT)                                   0.09       0.59 r
+  execute_stage/alu_inst/sub_28/U2_1/CO (FADDX1_LVT)      0.10       0.69 r
+  execute_stage/alu_inst/sub_28/U2_2/CO (FADDX1_LVT)      0.08       0.77 r
+  execute_stage/alu_inst/sub_28/U2_3/CO (FADDX1_LVT)      0.08       0.85 r
+  execute_stage/alu_inst/sub_28/U2_4/CO (FADDX1_LVT)      0.08       0.93 r
+  execute_stage/alu_inst/sub_28/U2_5/CO (FADDX1_LVT)      0.08       1.02 r
+  execute_stage/alu_inst/sub_28/U2_6/CO (FADDX1_LVT)      0.08       1.10 r
+  execute_stage/alu_inst/sub_28/U2_7/CO (FADDX1_LVT)      0.08       1.18 r
+  execute_stage/alu_inst/sub_28/U2_8/CO (FADDX1_LVT)      0.08       1.26 r
+  execute_stage/alu_inst/sub_28/U2_9/CO (FADDX1_LVT)      0.08       1.34 r
+  execute_stage/alu_inst/sub_28/U2_10/CO (FADDX1_LVT)     0.08       1.43 r
+  execute_stage/alu_inst/sub_28/U2_11/CO (FADDX1_LVT)     0.08       1.51 r
+  execute_stage/alu_inst/sub_28/U2_12/CO (FADDX1_LVT)     0.08       1.59 r
+  execute_stage/alu_inst/sub_28/U2_13/CO (FADDX1_LVT)     0.08       1.67 r
+  execute_stage/alu_inst/sub_28/U2_14/CO (FADDX1_LVT)     0.08       1.75 r
+  execute_stage/alu_inst/sub_28/U2_15/CO (FADDX1_LVT)     0.08       1.83 r
+  execute_stage/alu_inst/sub_28/U2_16/CO (FADDX1_LVT)     0.08       1.92 r
+  execute_stage/alu_inst/sub_28/U2_17/CO (FADDX1_LVT)     0.08       2.00 r
+  execute_stage/alu_inst/sub_28/U2_18/CO (FADDX1_LVT)     0.08       2.08 r
+  execute_stage/alu_inst/sub_28/U2_19/CO (FADDX1_LVT)     0.08       2.16 r
+  execute_stage/alu_inst/sub_28/U2_20/CO (FADDX1_LVT)     0.08       2.24 r
+  execute_stage/alu_inst/sub_28/U2_21/CO (FADDX1_LVT)     0.08       2.32 r
+  execute_stage/alu_inst/sub_28/U2_22/CO (FADDX1_LVT)     0.08       2.41 r
+  execute_stage/alu_inst/sub_28/U2_23/CO (FADDX1_LVT)     0.08       2.49 r
+  execute_stage/alu_inst/sub_28/U2_24/CO (FADDX1_LVT)     0.08       2.57 r
+  execute_stage/alu_inst/sub_28/U2_25/CO (FADDX1_LVT)     0.08       2.65 r
+  execute_stage/alu_inst/sub_28/U2_26/CO (FADDX1_LVT)     0.08       2.73 r
+  execute_stage/alu_inst/sub_28/U2_27/CO (FADDX1_LVT)     0.08       2.81 r
+  execute_stage/alu_inst/sub_28/U2_28/CO (FADDX1_LVT)     0.08       2.90 r
+  execute_stage/alu_inst/sub_28/U2_29/CO (FADDX1_LVT)     0.08       2.98 r
+  execute_stage/alu_inst/sub_28/U2_30/CO (FADDX1_LVT)     0.08       3.06 r
+  execute_stage/alu_inst/sub_28/U2_31/S (FADDX1_LVT)      0.10       3.16 f
+  U2895/Y (AO222X1_LVT)                                   0.07       3.23 f
+  U5119/Y (OR2X1_LVT)                                     0.05       3.28 f
+  U4886/Y (OR4X1_LVT)                                     0.08       3.36 f
+  U82/Y (NOR4X1_LVT)                                      0.08       3.44 r
+  U2623/Y (NAND4X0_LVT)                                   0.05       3.48 f
+  U5120/Y (XOR2X1_LVT)                                    0.08       3.57 f
+  U2622/Y (AND2X1_LVT)                                    0.04       3.61 f
+  U2621/Y (OA222X1_LVT)                                   0.05       3.66 f
+  U2620/Y (NAND3X0_LVT)                                   0.04       3.70 r
+  U2619/Y (NAND2X0_LVT)                                   0.04       3.74 f
+  U2618/Y (AND2X1_LVT)                                    0.08       3.82 f
+  U4435/Y (INVX1_LVT)                                     0.06       3.88 r
+  U4882/Y (INVX1_LVT)                                     0.05       3.92 f
+  U2617/Y (OA21X1_LVT)                                    0.07       3.99 f
+  U2615/Y (OR2X1_LVT)                                     0.05       4.04 f
+  U5282/Y (AOI221X1_LVT)                                  0.05       4.09 r
+  U2614/Y (NAND4X0_LVT)                                   0.04       4.14 f
+  U5117/Y (INVX1_LVT)                                     0.05       4.18 r
+  U2256/Y (AND3X1_LVT)                                    0.07       4.25 r
+  U1441/Y (NAND2X0_LVT)                                   0.11       4.36 f
+  U4756/Y (INVX1_LVT)                                     0.12       4.47 r
+  U4533/Y (INVX1_LVT)                                     0.06       4.53 f
+  U4532/Y (INVX1_LVT)                                     0.09       4.62 r
+  U1417/Y (AO22X1_LVT)                                    0.07       4.69 r
+  rf/mem_reg[5][21]/D (DFFARX1_LVT)                       0.01       4.70 r
+  data arrival time                                                  4.70
+
+  clock clk (rise edge)                                   7.00       7.00
+  clock network delay (ideal)                             0.00       7.00
+  rf/mem_reg[5][21]/CLK (DFFARX1_LVT)                     0.00       7.00 r
+  library setup time                                     -0.03       6.97
+  data required time                                                 6.97
+  --------------------------------------------------------------------------
+  data required time                                                 6.97
+  data arrival time                                                 -4.70
+  --------------------------------------------------------------------------
+  slack (MET)                                                        2.27
+
+
+  Startpoint: rf/mem_reg[30][0]
+              (rising edge-triggered flip-flop clocked by clk)
+  Endpoint: rf/mem_reg[5][22]
+            (rising edge-triggered flip-flop clocked by clk)
+  Path Group: clk
+  Path Type: max
+
+  Des/Clust/Port     Wire Load Model       Library
+  ------------------------------------------------
+  hart               16000                 saed32lvt_tt0p85v25c
+
+  Point                                                   Incr       Path
+  --------------------------------------------------------------------------
+  clock clk (rise edge)                                   0.00       0.00
+  clock network delay (ideal)                             0.00       0.00
+  rf/mem_reg[30][0]/CLK (DFFARX1_LVT)                     0.00 #     0.00 r
+  rf/mem_reg[30][0]/QN (DFFARX1_LVT)                      0.07       0.07 r
+  U4335/Y (OA22X1_LVT)                                    0.05       0.12 r
+  U4334/Y (OA221X1_LVT)                                   0.05       0.17 r
+  U4333/Y (NAND4X0_LVT)                                   0.04       0.21 f
+  U4324/Y (AO22X1_LVT)                                    0.07       0.28 f
+  U5402/Y (AO22X1_LVT)                                    0.08       0.35 f
+  U5118/Y (INVX1_LVT)                                     0.07       0.43 r
+  U4441/Y (INVX2_LVT)                                     0.08       0.51 f
+  U4242/Y (NAND2X0_LVT)                                   0.09       0.59 r
+  execute_stage/alu_inst/sub_28/U2_1/CO (FADDX1_LVT)      0.10       0.69 r
+  execute_stage/alu_inst/sub_28/U2_2/CO (FADDX1_LVT)      0.08       0.77 r
+  execute_stage/alu_inst/sub_28/U2_3/CO (FADDX1_LVT)      0.08       0.85 r
+  execute_stage/alu_inst/sub_28/U2_4/CO (FADDX1_LVT)      0.08       0.93 r
+  execute_stage/alu_inst/sub_28/U2_5/CO (FADDX1_LVT)      0.08       1.02 r
+  execute_stage/alu_inst/sub_28/U2_6/CO (FADDX1_LVT)      0.08       1.10 r
+  execute_stage/alu_inst/sub_28/U2_7/CO (FADDX1_LVT)      0.08       1.18 r
+  execute_stage/alu_inst/sub_28/U2_8/CO (FADDX1_LVT)      0.08       1.26 r
+  execute_stage/alu_inst/sub_28/U2_9/CO (FADDX1_LVT)      0.08       1.34 r
+  execute_stage/alu_inst/sub_28/U2_10/CO (FADDX1_LVT)     0.08       1.43 r
+  execute_stage/alu_inst/sub_28/U2_11/CO (FADDX1_LVT)     0.08       1.51 r
+  execute_stage/alu_inst/sub_28/U2_12/CO (FADDX1_LVT)     0.08       1.59 r
+  execute_stage/alu_inst/sub_28/U2_13/CO (FADDX1_LVT)     0.08       1.67 r
+  execute_stage/alu_inst/sub_28/U2_14/CO (FADDX1_LVT)     0.08       1.75 r
+  execute_stage/alu_inst/sub_28/U2_15/CO (FADDX1_LVT)     0.08       1.83 r
+  execute_stage/alu_inst/sub_28/U2_16/CO (FADDX1_LVT)     0.08       1.92 r
+  execute_stage/alu_inst/sub_28/U2_17/CO (FADDX1_LVT)     0.08       2.00 r
+  execute_stage/alu_inst/sub_28/U2_18/CO (FADDX1_LVT)     0.08       2.08 r
+  execute_stage/alu_inst/sub_28/U2_19/CO (FADDX1_LVT)     0.08       2.16 r
+  execute_stage/alu_inst/sub_28/U2_20/CO (FADDX1_LVT)     0.08       2.24 r
+  execute_stage/alu_inst/sub_28/U2_21/CO (FADDX1_LVT)     0.08       2.32 r
+  execute_stage/alu_inst/sub_28/U2_22/CO (FADDX1_LVT)     0.08       2.41 r
+  execute_stage/alu_inst/sub_28/U2_23/CO (FADDX1_LVT)     0.08       2.49 r
+  execute_stage/alu_inst/sub_28/U2_24/CO (FADDX1_LVT)     0.08       2.57 r
+  execute_stage/alu_inst/sub_28/U2_25/CO (FADDX1_LVT)     0.08       2.65 r
+  execute_stage/alu_inst/sub_28/U2_26/CO (FADDX1_LVT)     0.08       2.73 r
+  execute_stage/alu_inst/sub_28/U2_27/CO (FADDX1_LVT)     0.08       2.81 r
+  execute_stage/alu_inst/sub_28/U2_28/CO (FADDX1_LVT)     0.08       2.90 r
+  execute_stage/alu_inst/sub_28/U2_29/CO (FADDX1_LVT)     0.08       2.98 r
+  execute_stage/alu_inst/sub_28/U2_30/CO (FADDX1_LVT)     0.08       3.06 r
+  execute_stage/alu_inst/sub_28/U2_31/S (FADDX1_LVT)      0.10       3.16 f
+  U2895/Y (AO222X1_LVT)                                   0.07       3.23 f
+  U5119/Y (OR2X1_LVT)                                     0.05       3.28 f
+  U4886/Y (OR4X1_LVT)                                     0.08       3.36 f
+  U82/Y (NOR4X1_LVT)                                      0.08       3.44 r
+  U2623/Y (NAND4X0_LVT)                                   0.05       3.48 f
+  U5120/Y (XOR2X1_LVT)                                    0.08       3.57 f
+  U2622/Y (AND2X1_LVT)                                    0.04       3.61 f
+  U2621/Y (OA222X1_LVT)                                   0.05       3.66 f
+  U2620/Y (NAND3X0_LVT)                                   0.04       3.70 r
+  U2619/Y (NAND2X0_LVT)                                   0.04       3.74 f
+  U2618/Y (AND2X1_LVT)                                    0.08       3.82 f
+  U4435/Y (INVX1_LVT)                                     0.06       3.88 r
+  U4882/Y (INVX1_LVT)                                     0.05       3.92 f
+  U2617/Y (OA21X1_LVT)                                    0.07       3.99 f
+  U2615/Y (OR2X1_LVT)                                     0.05       4.04 f
+  U5282/Y (AOI221X1_LVT)                                  0.05       4.09 r
+  U2614/Y (NAND4X0_LVT)                                   0.04       4.14 f
+  U5117/Y (INVX1_LVT)                                     0.05       4.18 r
+  U2256/Y (AND3X1_LVT)                                    0.07       4.25 r
+  U1441/Y (NAND2X0_LVT)                                   0.11       4.36 f
+  U4756/Y (INVX1_LVT)                                     0.12       4.47 r
+  U4533/Y (INVX1_LVT)                                     0.06       4.53 f
+  U4532/Y (INVX1_LVT)                                     0.09       4.62 r
+  U1416/Y (AO22X1_LVT)                                    0.07       4.69 r
+  rf/mem_reg[5][22]/D (DFFARX1_LVT)                       0.01       4.70 r
+  data arrival time                                                  4.70
+
+  clock clk (rise edge)                                   7.00       7.00
+  clock network delay (ideal)                             0.00       7.00
+  rf/mem_reg[5][22]/CLK (DFFARX1_LVT)                     0.00       7.00 r
+  library setup time                                     -0.03       6.97
+  data required time                                                 6.97
+  --------------------------------------------------------------------------
+  data required time                                                 6.97
+  data arrival time                                                 -4.70
+  --------------------------------------------------------------------------
+  slack (MET)                                                        2.27
+
+
+1

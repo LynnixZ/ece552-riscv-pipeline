@@ -1,0 +1,177 @@
+ 
+****************************************
+Report : timing
+        -path full
+        -delay min
+        -nworst 5
+        -max_paths 5
+Design : hart
+Version: X-2025.06
+Date   : Sat Oct 11 18:27:00 2025
+****************************************
+
+ # A fanout number of 1000 was used for high fanout net computations.
+
+Operating Conditions: tt0p85v25c   Library: saed32lvt_tt0p85v25c
+Wire Load Model Mode: enclosed
+
+  Startpoint: pc_reg[0] (rising edge-triggered flip-flop clocked by clk)
+  Endpoint: pc_reg[0] (rising edge-triggered flip-flop clocked by clk)
+  Path Group: clk
+  Path Type: min
+
+  Des/Clust/Port     Wire Load Model       Library
+  ------------------------------------------------
+  hart               16000                 saed32lvt_tt0p85v25c
+
+  Point                                    Incr       Path
+  -----------------------------------------------------------
+  clock clk (rise edge)                    0.00       0.00
+  clock network delay (ideal)              0.00       0.00
+  pc_reg[0]/CLK (DFFX1_LVT)                0.00 #     0.00 r
+  pc_reg[0]/Q (DFFX1_LVT)                  0.08       0.08 r
+  U2530/Y (AND2X1_LVT)                     0.04       0.12 r
+  pc_reg[0]/D (DFFX1_LVT)                  0.01       0.13 r
+  data arrival time                                   0.13
+
+  clock clk (rise edge)                    0.00       0.00
+  clock network delay (ideal)              0.00       0.00
+  pc_reg[0]/CLK (DFFX1_LVT)                0.00       0.00 r
+  library hold time                       -0.01      -0.01
+  data required time                                 -0.01
+  -----------------------------------------------------------
+  data required time                                 -0.01
+  data arrival time                                  -0.13
+  -----------------------------------------------------------
+  slack (MET)                                         0.14
+
+
+  Startpoint: pc_reg[1] (rising edge-triggered flip-flop clocked by clk)
+  Endpoint: pc_reg[1] (rising edge-triggered flip-flop clocked by clk)
+  Path Group: clk
+  Path Type: min
+
+  Des/Clust/Port     Wire Load Model       Library
+  ------------------------------------------------
+  hart               16000                 saed32lvt_tt0p85v25c
+
+  Point                                    Incr       Path
+  -----------------------------------------------------------
+  clock clk (rise edge)                    0.00       0.00
+  clock network delay (ideal)              0.00       0.00
+  pc_reg[1]/CLK (DFFX1_LVT)                0.00 #     0.00 r
+  pc_reg[1]/Q (DFFX1_LVT)                  0.09       0.09 r
+  U2531/Y (AND2X1_LVT)                     0.04       0.13 r
+  pc_reg[1]/D (DFFX1_LVT)                  0.01       0.14 r
+  data arrival time                                   0.14
+
+  clock clk (rise edge)                    0.00       0.00
+  clock network delay (ideal)              0.00       0.00
+  pc_reg[1]/CLK (DFFX1_LVT)                0.00       0.00 r
+  library hold time                       -0.01      -0.01
+  data required time                                 -0.01
+  -----------------------------------------------------------
+  data required time                                 -0.01
+  data arrival time                                  -0.14
+  -----------------------------------------------------------
+  slack (MET)                                         0.15
+
+
+  Startpoint: pc_reg[0] (rising edge-triggered flip-flop clocked by clk)
+  Endpoint: pc_reg[0] (rising edge-triggered flip-flop clocked by clk)
+  Path Group: clk
+  Path Type: min
+
+  Des/Clust/Port     Wire Load Model       Library
+  ------------------------------------------------
+  hart               16000                 saed32lvt_tt0p85v25c
+
+  Point                                    Incr       Path
+  -----------------------------------------------------------
+  clock clk (rise edge)                    0.00       0.00
+  clock network delay (ideal)              0.00       0.00
+  pc_reg[0]/CLK (DFFX1_LVT)                0.00 #     0.00 r
+  pc_reg[0]/Q (DFFX1_LVT)                  0.09       0.09 f
+  U2530/Y (AND2X1_LVT)                     0.05       0.13 f
+  pc_reg[0]/D (DFFX1_LVT)                  0.01       0.14 f
+  data arrival time                                   0.14
+
+  clock clk (rise edge)                    0.00       0.00
+  clock network delay (ideal)              0.00       0.00
+  pc_reg[0]/CLK (DFFX1_LVT)                0.00       0.00 r
+  library hold time                       -0.01      -0.01
+  data required time                                 -0.01
+  -----------------------------------------------------------
+  data required time                                 -0.01
+  data arrival time                                  -0.14
+  -----------------------------------------------------------
+  slack (MET)                                         0.15
+
+
+  Startpoint: rf/mem_reg[1][0]
+              (rising edge-triggered flip-flop clocked by clk)
+  Endpoint: rf/mem_reg[1][0]
+            (rising edge-triggered flip-flop clocked by clk)
+  Path Group: clk
+  Path Type: min
+
+  Des/Clust/Port     Wire Load Model       Library
+  ------------------------------------------------
+  hart               16000                 saed32lvt_tt0p85v25c
+
+  Point                                    Incr       Path
+  -----------------------------------------------------------
+  clock clk (rise edge)                    0.00       0.00
+  clock network delay (ideal)              0.00       0.00
+  rf/mem_reg[1][0]/CLK (DFFARX1_LVT)       0.00 #     0.00 r
+  rf/mem_reg[1][0]/Q (DFFARX1_LVT)         0.09       0.09 f
+  U2323/Y (AO22X1_LVT)                     0.04       0.13 f
+  rf/mem_reg[1][0]/D (DFFARX1_LVT)         0.01       0.14 f
+  data arrival time                                   0.14
+
+  clock clk (rise edge)                    0.00       0.00
+  clock network delay (ideal)              0.00       0.00
+  rf/mem_reg[1][0]/CLK (DFFARX1_LVT)       0.00       0.00 r
+  library hold time                       -0.01      -0.01
+  data required time                                 -0.01
+  -----------------------------------------------------------
+  data required time                                 -0.01
+  data arrival time                                  -0.14
+  -----------------------------------------------------------
+  slack (MET)                                         0.15
+
+
+  Startpoint: rf/mem_reg[1][1]
+              (rising edge-triggered flip-flop clocked by clk)
+  Endpoint: rf/mem_reg[1][1]
+            (rising edge-triggered flip-flop clocked by clk)
+  Path Group: clk
+  Path Type: min
+
+  Des/Clust/Port     Wire Load Model       Library
+  ------------------------------------------------
+  hart               16000                 saed32lvt_tt0p85v25c
+
+  Point                                    Incr       Path
+  -----------------------------------------------------------
+  clock clk (rise edge)                    0.00       0.00
+  clock network delay (ideal)              0.00       0.00
+  rf/mem_reg[1][1]/CLK (DFFARX1_LVT)       0.00 #     0.00 r
+  rf/mem_reg[1][1]/Q (DFFARX1_LVT)         0.09       0.09 f
+  U2322/Y (AO22X1_LVT)                     0.04       0.13 f
+  rf/mem_reg[1][1]/D (DFFARX1_LVT)         0.01       0.14 f
+  data arrival time                                   0.14
+
+  clock clk (rise edge)                    0.00       0.00
+  clock network delay (ideal)              0.00       0.00
+  rf/mem_reg[1][1]/CLK (DFFARX1_LVT)       0.00       0.00 r
+  library hold time                       -0.01      -0.01
+  data required time                                 -0.01
+  -----------------------------------------------------------
+  data required time                                 -0.01
+  data arrival time                                  -0.14
+  -----------------------------------------------------------
+  slack (MET)                                         0.15
+
+
+1
